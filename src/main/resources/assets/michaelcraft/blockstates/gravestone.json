@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "lit=false": { "model": "michaelcraft:gravestone" },
+        "lit=true": { "model": "michaelcraft:gravestone_lit" }
+    }
+}

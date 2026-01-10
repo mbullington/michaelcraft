@@ -1,0 +1,11 @@
+key.michaelcraft.ping=Ping Location
+key.categories.michaelcraft=Michaelcraft
+
+item.michaelcraft.debug_sword.name=Debug Sword
+item.netherStar.name=End Star
+
+tile.michaelcraft.gravestone.name=Gravestone
+tile.michaelcraft.lodestone.name=Lodestone
+item.michaelcraft.recall_idol.name=Recall Idol
+tile.michaelcraft.hazard.name=Hazard Block
+tile.michaelcraft.chorus_elevator.name=Chorus Elevator

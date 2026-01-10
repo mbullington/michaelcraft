@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "net.mbullington.michaelcraft.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mixins.michaelcraft.refmap.json",
+  "minVersion": "0.8",
+  "client": [
+    "client.MixinEntityRenderer",
+    "client.MixinGuiOverlayDebug",
+    "client.MixinGuiScreenResourcePacks",
+    "client.MixinRenderGlobal",
+    "client.MixinRenderItem"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
